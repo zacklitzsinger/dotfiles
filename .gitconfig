@@ -1,0 +1,6 @@
+[alias]
+	co = checkout
+	cob = checkout -b
+	m = commit -m
+	amend = commit --amend
+	s = status
